@@ -1,0 +1,17 @@
+# IDE / editor
+.vscode/
+.idea/
+*.iml
+
+# Metals / Bloop / Scala CLI
+.metals/
+.bsp/
+.bloop/
+.scala-build/
+
+# Build outputs
+target/
+project/target/
+
+# OS
+.DS_Store
